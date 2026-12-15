@@ -1,0 +1,32 @@
+{
+  "name": "fadefinder",
+  "version": "1.0.0",
+  "description": "Plan your next fade: describe haircut, estimate barber cost, compare barbershops, plan visit timing, haircut schedule, draft booking message.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://fade-finder.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/fadefinder-plugin",
+  "license": "MIT",
+  "keywords": [
+    "barber",
+    "barbershops",
+    "booking",
+    "compare",
+    "cost",
+    "describe",
+    "draft",
+    "estimate",
+    "haircut",
+    "message",
+    "plan",
+    "schedule",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "FadeFinder",
+  "documentationUrl": "https://fade-finder.magicteams.ai/",
+  "supportUrl": "https://fade-finder.magicteams.ai/support",
+  "privacyPolicyUrl": "https://fade-finder.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://fade-finder.magicteams.ai/terms"
+}

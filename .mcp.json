@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fadefinder": {
+      "type": "http",
+      "url": "https://fade-finder.magicteams.ai/mcp"
+    }
+  }
+}

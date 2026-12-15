@@ -1,0 +1,14 @@
+{
+  "name": "fadefinder",
+  "description": "FadeFinder: Plan your next fade.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "fadefinder",
+      "source": "./",
+      "description": "Plan your next fade: describe haircut, estimate barber cost, compare barbershops, plan visit timing, haircut schedule, draft booking message."
+    }
+  ]
+}
